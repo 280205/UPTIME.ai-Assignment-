@@ -1,0 +1,79 @@
+.github-profile {
+  min-height: 100vh;
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 296px 1fr;
+  gap: 24px;
+  padding: 32px 0;
+  align-items: start;
+}
+
+.sidebar {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.main-content {
+  min-width: 0;
+}
+
+/* Loading state */
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 16px;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #d0d7de;
+  border-top-color: #0969da;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #cf222e;
+  font-size: 18px;
+}
+
+/* Responsive design */
+@media (max-width: 1012px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .sidebar {
+    order: 2;
+  }
+  
+  .main-content {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 8px;
+  }
+  
+  .profile-layout {
+    gap: 16px;
+    padding: 16px 0;
+  }
+}

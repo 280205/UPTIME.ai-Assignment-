@@ -1,0 +1,27 @@
+<div class="github-profile" *ngIf="!loading">
+  <app-profile-header [user]="user"></app-profile-header>
+  
+  <div class="container">
+    <div class="profile-layout">
+      <aside class="sidebar">
+        <app-profile-sidebar [user]="user"></app-profile-sidebar>
+      </aside>
+      
+      <main class="main-content">
+        <app-tabs></app-tabs>
+        <app-popular-repos></app-popular-repos>
+        <app-contribution-graph></app-contribution-graph>
+        <app-activity-feed></app-activity-feed>
+      </main>
+    </div>
+  </div>
+</div>
+
+<div class="loading" *ngIf="loading">
+  <div class="spinner"></div>
+  <p>Loading profile...</p>
+</div>
+
+<div class="error" *ngIf="error && !loading">
+  <p>Failed to load profile. Please try again later.</p>
+</div>

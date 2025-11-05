@@ -1,0 +1,65 @@
+<div class="contribution-section">
+  <div class="section-header">
+    <h2 class="section-title">
+      <span class="year">{{ totalContributions }}</span> contributions in the last year
+    </h2>
+  </div>
+  
+  <div class="contribution-content">
+    <div class="contribution-graph" *ngIf="!loading">
+      <div echarts [options]="chartOption" class="chart-container"></div>
+      
+      <div class="legend">
+        <span class="legend-text">Less</span>
+        <div class="legend-colors">
+          <span class="color-box level-0"></span>
+          <span class="color-box level-1"></span>
+          <span class="color-box level-2"></span>
+          <span class="color-box level-3"></span>
+          <span class="color-box level-4"></span>
+        </div>
+        <span class="legend-text">More</span>
+      </div>
+    </div>
+
+    <div class="year-selector">
+      <button 
+        *ngFor="let year of availableYears" 
+        [class.active]="year === selectedYear"
+        (click)="selectYear(year)"
+        class="year-btn">
+        {{ year }}
+      </button>
+    </div>
+  </div>
+  
+  <div class="loading-state" *ngIf="loading">
+    <div class="spinner-small"></div>
+    <span>Loading contribution data...</span>
+  </div>
+
+  <!-- Activity Overview Section -->
+  <div class="activity-overview" *ngIf="!loading">
+    <div class="activity-left">
+      <h3 class="activity-title">Activity overview</h3>
+      
+      <div class="contributed-repos">
+        <i class="fas fa-book"></i>
+        <div class="contrib-text">
+          <span>Contributed to </span>
+          <a href="#" class="repo-link">UptimeAI/uptime_webapp</a>,
+          <a href="#" class="repo-link">UptimeAI/uptime_server</a>,
+          <a href="#" class="repo-link">UptimeAI/uptime_ml</a>
+          <span> and 13 other repositories</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="activity-right">
+      <h3 class="chart-title">Code review</h3>
+      <div class="review-chart">
+        <div echarts [options]="reviewChartOption" class="review-chart-container"></div>
+      </div>
+    </div>
+  </div>
+</div>

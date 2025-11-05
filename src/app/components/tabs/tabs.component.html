@@ -1,0 +1,21 @@
+<nav class="tabs-nav">
+  <div class="tabs-container">
+    <button 
+      *ngFor="let tab of tabs" 
+      class="tab-item" 
+      [class.active]="activeTab === tab.id"
+      (click)="setActiveTab(tab.id)">
+      <i [class]="tab.icon"></i>
+      <span>{{ tab.label }}</span>
+      <span class="count" *ngIf="tab.count !== undefined">{{ tab.count }}</span>
+    </button>
+  </div>
+</nav>
+
+<div class="tab-content" *ngIf="activeTab !== 'overview'">
+  <div class="content-placeholder">
+    <i class="fas fa-code"></i>
+    <h3>Tab Content</h3>
+    <p>This tab is functional but content is not implemented yet.</p>
+  </div>
+</div>

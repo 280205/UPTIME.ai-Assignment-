@@ -1,0 +1,41 @@
+<div class="activity-section">
+  <div class="section-header">
+    <h2 class="section-title">Contribution activity</h2>
+    <div class="period-selector">
+      <button class="period-btn active">{{ currentYear }}</button>
+    </div>
+  </div>
+  
+  <div class="activity-timeline">
+    <div class="timeline-header">
+      <span class="timeline-month">October 2024</span>
+    </div>
+    
+    <div class="activity-list">
+      <div class="activity-item" *ngFor="let activity of activities">
+        <div class="activity-icon">
+          <i [class]="getActivityIcon(activity.type)"></i>
+        </div>
+        <div class="activity-content">
+          <div class="activity-header">
+            <span class="activity-action">{{ activity.action }}</span>
+          </div>
+          <div class="activity-repos">
+            <a href="#" class="repo-link">
+              <i class="fas fa-book"></i>
+              {{ activity.repo }}
+            </a>
+            <span class="repo-badge" *ngIf="activity.count && activity.count > 1">
+              +{{ activity.count - 1 }} more
+            </span>
+          </div>
+          <div class="activity-date">{{ activity.date }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="show-more">
+    <button class="show-more-btn">Show more activity</button>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<header class="profile-header">
+  <div class="container">
+    <nav class="header-nav">
+      <div class="nav-left">
+        <a href="#" class="logo">
+          <i class="fab fa-github"></i>
+        </a>
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search or jump to...">
+        </div>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="nav-link">Pull requests</a>
+        <a href="#" class="nav-link">Issues</a>
+        <a href="#" class="nav-link">Codespaces</a>
+        <a href="#" class="nav-link">Marketplace</a>
+        <a href="#" class="nav-link">Explore</a>
+        <button class="icon-btn"><i class="far fa-bell"></i></button>
+        <button class="icon-btn"><i class="fas fa-plus"></i></button>
+        <button class="profile-btn" *ngIf="user">
+          <img [src]="user.avatar_url" [alt]="user.name">
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>

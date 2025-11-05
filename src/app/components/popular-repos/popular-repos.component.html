@@ -1,0 +1,41 @@
+<div class="popular-repos">
+  <div class="repos-header">
+    <h2 class="section-title">Popular repositories</h2>
+  </div>
+
+  <div class="repos-loading" *ngIf="loading">
+    <div class="spinner-small"></div>
+    <span>Loading repositories...</span>
+  </div>
+
+  <div class="repos-grid" *ngIf="!loading">
+    <div class="repo-card" *ngFor="let repo of repositories">
+      <div class="repo-header">
+        <a [href]="repo.html_url" target="_blank" class="repo-name">
+          <i class="fas fa-book"></i>
+          {{ repo.name }}
+        </a>
+        <span class="repo-visibility">{{ repo.visibility }}</span>
+      </div>
+      
+      <p class="repo-description" *ngIf="repo.description">
+        {{ repo.description }}
+      </p>
+
+      <div class="repo-meta">
+        <span class="repo-language" *ngIf="repo.language">
+          <span class="language-color" [style.background-color]="getLanguageColor(repo.language)"></span>
+          {{ repo.language }}
+        </span>
+        <span class="repo-stars" *ngIf="repo.stargazers_count > 0">
+          <i class="far fa-star"></i>
+          {{ repo.stargazers_count }}
+        </span>
+        <span class="repo-forks" *ngIf="repo.forks_count > 0">
+          <i class="fas fa-code-branch"></i>
+          {{ repo.forks_count }}
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
