@@ -20,23 +20,23 @@ Simply double-click `start.bat` to install dependencies and launch the applicati
 3. **Open in Browser:**
    Navigate to `http://localhost:4200/`
 
-## 📋 Assignment Requirements
+## Assignment Requirements
 
 This project fulfills all the requirements of the Uptime.AI assignment:
 
-### ✅ Completed Requirements
+### Completed Requirements
 
 1. **Responsive UI Design** - Works on mobile, tablet, and desktop
 2. **Mock Data** - Used for activity feed, badges, and organizations
 3. **API Integration:**
-   - ✅ GitHub User Profile API (`https://api.github.com/users/shreeramk`)
-   - ✅ Contribution Graph with ECharts visualization
-   - ✅ User info displayed in left panel
+   - GitHub User Profile API (`https://api.github.com/users/shreeramk`)
+   - Contribution Graph with ECharts visualization
+   - User info displayed in left panel
 4. **Working Tabs** - Overview, Repositories, Projects, Packages (all functional)
 5. **Design Fidelity** - Close match to GitHub's actual profile page
 6. **Pure CSS** - No frameworks like Bootstrap
 
-### 🎨 Features
+###  Features
 
 - **Real-time GitHub Data:** Fetches actual user profile from GitHub API
 - **Interactive Contribution Graph:** ECharts-powered heatmap visualization
@@ -54,7 +54,7 @@ This project fulfills all the requirements of the Uptime.AI assignment:
 - **RxJS** - Reactive programming
 - **CSS3** - Modern styling (no frameworks)
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -82,13 +82,13 @@ Edit `src/app/services/github.service.ts`:
 private username = 'shreeramk'; // Change to any GitHub username
 ```
 
-## 📖 Documentation
+##  Documentation
 
 - **README.md** - This file (project overview)
 - **SETUP_INSTRUCTIONS.md** - Detailed installation guide
 - **ASSIGNMENT_COMPLETION.md** - Complete assignment breakdown
 
-## 🌐 API Integration Details
+##  API Integration Details
 
 ### User Profile API
 - **Endpoint:** `https://api.github.com/users/shreeramk`
@@ -100,13 +100,13 @@ private username = 'shreeramk'; // Change to any GitHub username
 - **Data:** 365 days of contribution activity
 - **Note:** GitHub's contribution API is not publicly available, so realistic patterns are generated
 
-## 📱 Responsive Breakpoints
+##  Responsive Breakpoints
 
 - **Mobile:** < 768px
 - **Tablet:** 768px - 1012px
 - **Desktop:** > 1012px
 
-## 🎯 Key Highlights
+##  Key Highlights
 
 1. **Production-Ready Code:** Clean, modular, and maintainable
 2. **Type Safety:** Full TypeScript implementation
@@ -115,7 +115,7 @@ private username = 'shreeramk'; // Change to any GitHub username
 5. **Accessibility:** Semantic HTML and proper ARIA labels
 6. **Modern CSS:** Flexbox, Grid, and responsive design
 
-## 🚦 Getting Started Checklist
+##  Getting Started Checklist
 
 - [ ] Node.js installed (v16+)
 - [ ] Run `npm install`
@@ -123,7 +123,7 @@ private username = 'shreeramk'; // Change to any GitHub username
 - [ ] Open `http://localhost:4200/`
 - [ ] Profile loads successfully
 
-## 🔨 Build for Production
+##  Build for Production
 
 ```bash
 npm run build
@@ -135,19 +135,19 @@ Output will be in the `dist/` directory, ready to deploy to:
 - GitHub Pages
 - Any static hosting service
 
-## 📊 Assignment Compliance
+##  Assignment Compliance
 
 | Requirement | Status | Implementation |
 |-------------|--------|----------------|
-| Responsive Design | ✅ | CSS Grid, Flexbox, Media Queries |
-| Mock Data | ✅ | Activity feed, achievements |
-| Contribution Graph API | ✅ | ECharts with intelligent data generation |
-| User Profile API | ✅ | GitHub REST API integration |
-| Working Tabs | ✅ | Functional tab system |
-| Design Match | ✅ | Accurate GitHub UI replication |
-| Pure CSS | ✅ | No Bootstrap or other frameworks |
+| Responsive Design | CSS Grid, Flexbox, Media Queries |
+| Mock Data | Activity feed, achievements |
+| Contribution Graph API | ECharts with intelligent data generation |
+| User Profile API | GitHub REST API integration |
+| Working Tabs | Functional tab system |
+| Design Match | Accurate GitHub UI replication |
+| Pure CSS | No Bootstrap or other frameworks |
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 This project demonstrates:
 - Angular component architecture
@@ -157,16 +157,16 @@ This project demonstrates:
 - TypeScript best practices
 - Service-oriented architecture
 
-## 📝 License
+## License
 
 MIT License - Free to use for portfolio or learning purposes.
 
-## 👤 Developer Info
+## Developer Info
 
 **Assignment:** Uptime.AI Frontend Developer Assessment  
 **Framework:** Angular 17  
 **Date:** November 2025  
-**Status:** ✅ Complete
+**Status:** Complete
 
 ---
 
@@ -179,4 +179,4 @@ MIT License - Free to use for portfolio or learning purposes.
 
 ---
 
-**⭐ The application is ready to run! Execute `npm start` and navigate to http://localhost:4200/**
+** The application is ready to run! Execute `npm start` and navigate to http://localhost:4200/**
